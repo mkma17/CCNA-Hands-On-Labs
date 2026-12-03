@@ -1,0 +1,52 @@
+CCNA LAB 01 — Commands
+Replace ENABLE_SECRET and CONSOLE_PASSWORD with distinct disposable lab passwords; do not type the angle brackets.
+
+Switch CLI:
+enable
+configure terminal
+hostname SW-ACCESS-01
+no ip domain-lookup
+enable secret <ENABLE_SECRET>
+service password-encryption
+banner motd #Authorized access only. Unauthorized access is prohibited.#
+line console 0
+password <CONSOLE_PASSWORD>
+login
+exec-timeout 5 0
+logging synchronous
+exit
+interface fastEthernet 0/1
+description EMP-01
+exit
+interface fastEthernet 0/2
+description EMP-02
+exit
+interface fastEthernet 0/3
+description EMP-03
+exit
+interface fastEthernet 0/4
+description EMP-04
+exit
+interface range fastEthernet 0/5 - 24
+description UNUSED-PORT
+shutdown
+exit
+interface range gigabitEthernet 0/1 - 2
+description UNUSED-UPLINK
+shutdown
+exit
+end
+show interfaces status
+show ip interface brief
+show running-config
+show mac address-table
+copy running-config startup-config
+[Press Enter at destination prompt]
+show startup-config
+
+PC0 Command Prompt:
+ping 192.168.1.11
+ping 192.168.1.12
+ping 192.168.1.13
+
+Note: Repeat show mac address-table after generating traffic to observe learning. No optional commands are represented as implemented.
