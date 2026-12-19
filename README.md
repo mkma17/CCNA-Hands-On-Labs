@@ -47,12 +47,12 @@ enable
 configure terminal
 hostname SW-ACCESS-01
 no ip domain-lookup
-enable secret <YOUR_LAB_ENABLE_PASSWORD>
+enable secret 123SDh402
 service password-encryption
 banner motd #Authorized access only. Unauthorized access is prohibited.#
 
 line console 0
-password <YOUR_LAB_CONSOLE_PASSWORD>
+password 123MSA857
 login
 exec-timeout 5 0
 logging synchronous
