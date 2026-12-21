@@ -2,7 +2,7 @@
 
 In this lab, I configured Port Security on a Cisco 2960 switch to restrict access to one MAC address on an access port. I then connected an unauthorized PC, checked the violation, and restored the original connection.
 
-This lab builds on [Lab 01 – Building and securing a local network](https://medium.com/@MohammedA17/ccna-lab-01-%D8%A8%D9%86%D8%A7%D8%A1-%D8%B4%D8%A8%D9%83%D8%A9-%D9%85%D8%AD%D9%84%D9%8A%D8%A9-%D9%88%D8%AA%D8%A3%D9%85%D9%8A%D9%86%D9%87%D8%A7-%D8%A8%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85-cisco-packet-tracer-46e931fb9ca2).
+This lab builds on [Lab 01 – Building and securing a local network]([https://medium.com/@MohammedA17/ccna-lab-01-%D8%A8%D9%86%D8%A7%D8%A1-%D8%B4%D8%A8%D9%83%D8%A9-%D9%85%D8%AD%D9%84%D9%8A%D8%A9-%D9%88%D8%AA%D8%A3%D9%85%D9%8A%D9%86%D9%87%D8%A7-%D8%A8%D8%A7%D8%B3%D8%AA%D8%AE%D8%AF%D8%A7%D9%85-cisco-packet-tracer-46e931fb9ca2](https://github.com/mkma17/CCNA-Hands-On-Labs/tree/main/CCNA-LAB-01-Basic-LAN)).
 
 ## Lab setup
 
